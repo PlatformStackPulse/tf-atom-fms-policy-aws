@@ -55,7 +55,7 @@ AWS Provider
 
 ```hcl
 module "fms_policy" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-fms-policy-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-fms-policy-aws.git?ref=v1.1.0"
 
   namespace   = "eg"
   stage       = "prod"
